@@ -1,5 +1,3 @@
-EX FRIENDS FUCKING LEAVE ME ALONE. I AM NOT IN AN OKAY MENTAL STATE TO DEAL WITH THAT SHIT.
-
 ![GitHub Views](https://gitviews.com/user/hiddenvagenda.svg?style=social&label=headpats&base=18400)
 
 ![](IMG_0907.gif)
@@ -18,6 +16,8 @@ interact with lots of care, i am having a bad time lately :(
   my current interest is project hail mary ,, if you see me in a phm skin, fandom please dni. i get possessive (?) over it
 
   if you recognize me from protree or previous discord servers, please don't bring it up. i am trying to move on from past drama and relationships
+
+  i am an adult with p-ocd, minors please be careful! -16 dnf. minors do not make sexual jokes towards me
   
 </details>
 
