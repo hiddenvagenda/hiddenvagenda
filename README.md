@@ -1,3 +1,5 @@
+IMPORTANT UPDATE: i am currently homeless (staying in a shelter and occasionally with a friend, but yeah. things suck.) i'm doing okayish financially so not asking for money or anything, just asking for patience and understanding when interacting right now. thank you. ^_^'
+
 [COLOR MY TREE!!!](https://colormytree.me/2026/01KBE12VNW4CEYAXP6RCT931MC)
 
 ![GitHub Views](https://gitviews.com/user/hiddenvagenda.svg?style=social&label=headpats&base=18400)
