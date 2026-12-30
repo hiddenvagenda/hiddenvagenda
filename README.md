@@ -25,15 +25,11 @@ interact with lots of care, i am having a bad time lately :(
 
   i am an adult with p-ocd, minors please be careful! -16 dnf. minors do not make sexual jokes towards me
   
+
+unstable smp and related fandoms dni. i have nothing against the fandoms, i just have bad history with someone in them.
+
+  
 </details>
 
-<details>
-  <summary>magma drawings (drawn with mouse (T_T) )</summary>
 
-  <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1d5a47c4-c8ab-4939-a2d8-6fd63c282b99" />
 
-  <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1e40ca73-5508-4765-95f9-dfdc799facc6" />
-
-  <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f38c6b8f-e412-4e0d-944e-04689db2c1c8" />
-
-</details>
