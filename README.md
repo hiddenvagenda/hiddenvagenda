@@ -26,7 +26,7 @@ interact with lots of care, i am having a bad time lately :(
   i am an adult with p-ocd, minors please be careful! -16 dnf. minors do not make sexual jokes towards me
   
 
-unstable smp and related fandoms dni. i have nothing against the fandoms, i just have bad history with someone in them.
+unstable smp and related fandoms dni. i have nothing against the fandoms, i just have bad history with someone in them
 
   
 </details>
